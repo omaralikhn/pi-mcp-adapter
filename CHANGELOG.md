@@ -7,6 +7,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Security
+- Updated the MCP client, `cross-spawn`, `smol-toml`, `zod`, and transitive packages past their published advisories. An MCP connection that redirects to another origin now fails instead of forwarding its configured headers there, so set `url` to the final address.
+
 ### Fixed
 - Recovered MCP gateway requests nested inside proxy `args` instead of silently showing status, and now rejects invalid nested gateway requests with guidance. Thanks to [@ibrmora](https://github.com/ibrmora) for #363.
 
